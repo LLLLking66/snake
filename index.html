@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>贪吃蛇</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <h1>贪吃蛇</h1>
+      <p class="subtitle">一个简单的本地小游戏，打开网页就能玩。</p>
+
+      <div class="stats">
+        <div class="card">
+          <span class="label">分数</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="card">
+          <span class="label">状态</span>
+          <strong id="status">未开始</strong>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="start-btn" type="button">开始 / 暂停</button>
+        <button id="restart-btn" type="button">重新开始</button>
+      </div>
+
+      <ul class="tips">
+        <li>方向键或 WASD 控制移动</li>
+        <li>吃到红色食物会加分并变长</li>
+        <li>撞墙或撞到自己，游戏结束</li>
+      </ul>
+    </section>
+
+    <section class="board-wrap">
+      <canvas id="game" width="400" height="400" aria-label="贪吃蛇游戏画布"></canvas>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>
